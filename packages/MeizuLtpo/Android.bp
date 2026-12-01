@@ -1,0 +1,29 @@
+// SPDX-License-Identifier: Apache-2.0
+
+android_app {
+    name: "MeizuLtpo",
+    srcs: ["src/**/*.java"],
+    platform_apis: true,
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+    required: [
+        "meizu_ltpo_init",
+        "privapp-permissions-org.meizu.ltpo.xml",
+    ],
+}
+
+prebuilt_etc {
+    name: "meizu_ltpo_init",
+    src: "init.meizu_ltpo.rc",
+    filename_from_src: true,
+    sub_dir: "init",
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-org.meizu.ltpo.xml",
+    src: "permissions/privapp-permissions-org.meizu.ltpo.xml",
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}

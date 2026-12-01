@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: Apache-2.0
+
+on property:sys.boot_completed=1
+    write /sys/kernel/display_drivers/adfr_minfps ${persist.sys.meizu.ltpo_vrr:-1}
+
+on property:persist.sys.meizu.ltpo_vrr=* && property:sys.boot_completed=1
+    write /sys/kernel/display_drivers/adfr_minfps ${persist.sys.meizu.ltpo_vrr}
+
+on property:sys.meizu.dynamic_te_monitor=* && property:sys.boot_completed=1
+    write /sys/kernel/display_drivers/dynamic_te ${sys.meizu.dynamic_te_monitor}

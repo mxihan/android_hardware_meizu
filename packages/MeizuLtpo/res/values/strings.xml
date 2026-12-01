@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="ltpo_title">LTPO variable refresh rate</string>
+    <string name="ltpo_tile_label">LTPO VRR</string>
+    <string name="ltpo_switch_label">Enable LTPO ADFR</string>
+    <string name="ltpo_summary_on">On (1–%1$d Hz)</string>
+    <string name="ltpo_summary_on_system_locked">On (1–%1$d Hz, system floor %2$d Hz)</string>
+    <string name="ltpo_summary_on_90hz">On (90 Hz mode does not support 1 Hz ADFR)</string>
+    <string name="ltpo_summary_off">Off (fixed %1$d Hz)</string>
+    <string name="ltpo_unavailable">Not available on this panel</string>
+    <string name="ltpo_error">Could not update LTPO refresh rate</string>
+    <string name="ltpo_tile_range">1–%1$d Hz</string>
+    <string name="ltpo_tile_fixed">Fixed %1$d Hz</string>
+    <string name="ltpo_status_active">Hardware ADFR: Active (minfps=%1$d) · Display mode: %2$d Hz</string>
+    <string name="ltpo_status_inactive">Hardware ADFR: Off (minfps=%1$d) · Display mode: %2$d Hz</string>
+    <string name="ltpo_te_live">Live panel TE refresh rate: %1$d Hz</string>
+    <string name="ltpo_te_unavailable">Live panel TE refresh rate: Unavailable</string>
+    <string name="ltpo_description">Dynamically lowers panel refresh rate down to 1 Hz on static content to save power. Hardware ADFR operates in 120, 60, and 30 Hz modes; 90 Hz hardware mode runs at a fixed rate.</string>
+</resources>

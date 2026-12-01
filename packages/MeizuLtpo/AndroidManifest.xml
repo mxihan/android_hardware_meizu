@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.meizu.ltpo">
+
+    <uses-permission android:name="android.permission.WRITE_SETTINGS" />
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" />
+
+    <application
+        android:allowBackup="false"
+        android:icon="@drawable/ic_ltpo_vrr"
+        android:label="@string/ltpo_title">
+
+        <activity
+            android:name=".LtpoSettingsActivity"
+            android:exported="true"
+            android:icon="@drawable/ic_ltpo_vrr"
+            android:label="@string/ltpo_title"
+            android:permission="android.permission.WRITE_SECURE_SETTINGS"
+            android:theme="@style/LtpoDialogHost">
+            <intent-filter>
+                <action android:name="com.android.settings.action.EXTRA_SETTINGS" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE_PREFERENCES" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.category"
+                android:value="com.android.settings.category.ia.display" />
+            <meta-data
+                android:name="com.android.settings.group_key"
+                android:value="category_other" />
+            <meta-data
+                android:name="com.android.settings.keyhint"
+                android:value="meizu_ltpo_vrr" />
+            <meta-data
+                android:name="com.android.settings.switch_uri"
+                android:value="content://org.meizu.ltpo.settings" />
+            <meta-data
+                android:name="com.android.settings.summary_uri"
+                android:value="content://org.meizu.ltpo.settings" />
+        </activity>
+
+        <provider
+            android:name=".LtpoSettingsProvider"
+            android:authorities="org.meizu.ltpo.settings"
+            android:exported="true"
+            android:permission="android.permission.WRITE_SECURE_SETTINGS" />
+
+        <service
+            android:name=".LtpoTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_ltpo_vrr"
+            android:label="@string/ltpo_tile_label"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.quicksettings.TOGGLEABLE_TILE"
+                android:value="true" />
+        </service>
+    </application>
+</manifest>

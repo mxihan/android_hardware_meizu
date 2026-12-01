@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="ltpo_title">LTPO 可变刷新率</string>
+    <string name="ltpo_tile_label">LTPO 刷新率</string>
+    <string name="ltpo_switch_label">开启 LTPO 硬件降频</string>
+    <string name="ltpo_summary_on">已开启（1–%1$d Hz）</string>
+    <string name="ltpo_summary_on_system_locked">已开启（1–%1$d Hz，系统下限 %2$d Hz）</string>
+    <string name="ltpo_summary_on_90hz">已开启（90 Hz 模式不支持硬件 1 Hz 降频）</string>
+    <string name="ltpo_summary_off">已关闭（固定 %1$d Hz）</string>
+    <string name="ltpo_unavailable">当前屏幕不支持 LTPO 硬件降频</string>
+    <string name="ltpo_error">无法更改 LTPO 可变刷新率状态</string>
+    <string name="ltpo_tile_range">1–%1$d Hz</string>
+    <string name="ltpo_tile_fixed">固定 %1$d Hz</string>
+    <string name="ltpo_status_active">硬件 ADFR：已启用（minfps=%1$d）· 当前模式：%2$d Hz</string>
+    <string name="ltpo_status_inactive">硬件 ADFR：已关闭（minfps=%1$d）· 当前模式：%2$d Hz</string>
+    <string name="ltpo_te_live">面板实时 TE 刷新率：%1$d Hz</string>
+    <string name="ltpo_te_unavailable">面板实时 TE 刷新率：不可用</string>
+    <string name="ltpo_description">静态画面时自动降低屏幕硬件刷新率最低至 1 Hz 以节省功耗。硬件 ADFR 支持 120 / 60 / 30 Hz 模式，90 Hz 硬件模式下固定刷新率运行。</string>
+</resources>
